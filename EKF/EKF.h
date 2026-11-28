@@ -23,10 +23,6 @@ struct MotionModel {
     MatrixXd Q_;
 };
 
-struct Measurement {
-    double timestamp;
-};
-
 class Differential_drive : public MotionModel {
 public:
     Differential_drive () {
